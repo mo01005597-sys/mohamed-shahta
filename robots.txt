@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://mo01005597-sys.github.io/mohamed-shahta/sitemap.xml
